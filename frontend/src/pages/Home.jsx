@@ -1,0 +1,106 @@
+import React from "react";
+import BlogCard from "../components/Blogcard";
+
+const Home = () => {
+  const data = [
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+    {
+      title: "Is it worth investing in real estate?",
+      image: "https://picsum.photos/300/200",
+      description:
+        " Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi nihil, animi accusantium inventore accusamus quo perferendis aliquam modi quibusdam cum architecto consectetur omnis reiciendis. Facilis nemo rerum alias itaque, nesciunt illum animi doloremque ex explicabo exercitationem ullam voluptates vel ab illo? Eaque voluptas possimus atque quae, at, libero eius officiis consequatur velit dolorem, totam commodi obcaecati sint. Doloribus, ea obcaecati!",
+      createdOn: "24 Jan, 2024",
+      comments: "0",
+    },
+  ];
+  return (
+    <div>
+      <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+        {data.map((val, index) => (
+          <BlogCard blogData={val} />
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Home;
