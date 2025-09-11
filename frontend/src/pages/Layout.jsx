@@ -1,5 +1,5 @@
 import React from "react";
-import { Outlet, Link } from "react-router-dom";
+import { Outlet, Link, Links } from "react-router-dom";
 
 const Layout = () => {
   const menus = [
@@ -13,7 +13,10 @@ const Layout = () => {
       {/* Header */}
       <div className="border-b">
         <div className="container px-5 py-5 flex justify-between ">
-          <span className="font-extrabold text-3xl">Blogger</span>
+          <Link to="/">
+            {" "}
+            <span className="font-extrabold text-3xl">Blogger</span>
+          </Link>
           <div className="flex  ">
             <ul className="flex gap-5  items-center">
               {menus.map((menu, index) => (
@@ -25,7 +28,7 @@ const Layout = () => {
               ))}
             </ul>
             <button className="bg-slate-500 rounded-md text-white px-2 py-1 ml-10">
-              + New Post
+              <Link to="/create"> + New Post</Link>
             </button>
           </div>
         </div>
