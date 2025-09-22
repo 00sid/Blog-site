@@ -1,5 +1,6 @@
 const express = require("express");
 
+const client = require("./db/connection.js");
 const app = express();
 
 app.get("/", (req, res) => {
