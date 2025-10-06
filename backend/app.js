@@ -2,6 +2,7 @@ const express = require("express");
 
 const client = require("./db/connection.js");
 const app = express();
+const cors = require("cors");
 const multer = require("multer");
 const storage = multer.diskStorage({
   destination: function (req, file, cb) {
@@ -14,7 +15,7 @@ const storage = multer.diskStorage({
 
 const upload = multer({ storage: storage });
 app.use(express.json()); //used to access the req.body sent by postman using post method
-
+app.use(cors());
 app.get("/", (req, res) => {
   res.json({ message: "hello World" });
 });
