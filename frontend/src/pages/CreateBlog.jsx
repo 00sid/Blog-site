@@ -52,7 +52,6 @@ const CreateBlog = () => {
     <div className="flex items-center justify-center">
       <div className="p-5 bg-slate-200 rounded-xl w-[60%]">
         <h1 className="text-2xl mb-5">Create Blog Post</h1>
-        <p>{JSON.stringify(newBlog)}</p>
         <div className="flex flex-col">
           <label className="text-gray-500">Title</label>
           <input
