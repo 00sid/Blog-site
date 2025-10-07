@@ -10,7 +10,7 @@ const Home = () => {
     async function fetchBlog() {
       const allBlogs = await getBlogs();
       setBlogs(allBlogs.data);
-      // console.log(allBlogs);
+      console.log(allBlogs.data);
     }
     fetchBlog();
   }, []);
@@ -104,10 +104,16 @@ const Home = () => {
       comments: "0",
     },
   ];
-  return (
+  return blogs == null ? (
+    <div>
+      <p>There is no data at all.</p>
+    </div>
+  ) : (
     <div>
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
-        {blogs && blogs.map((val, index) => <BlogCard blogData={val} />)}
+        {blogs.map((val, index) => (
+          <BlogCard blogData={val} />
+        ))}
       </div>
     </div>
   );
