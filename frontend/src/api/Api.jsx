@@ -45,3 +45,20 @@ export const uploadFile = async (file) => {
     return error;
   }
 };
+
+export const getBlogById = async (id) => {
+  try {
+    const result = await axios.get(apiUrl + "/blogs/" + id);
+    return result.data;
+  } catch (error) {
+    return error;
+  }
+};
+export const filteredList = async (category) => {
+  try {
+    const result = await axios.get(apiUrl + "/" + category);
+    return result.data;
+  } catch (error) {
+    return error;
+  }
+};
