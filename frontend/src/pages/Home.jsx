@@ -1,7 +1,19 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import BlogCard from "../components/Blogcard";
+import { getBlogs } from "../api/Api";
 
 const Home = () => {
+  const [blogs, setBlogs] = useState(null);
+  useEffect(() => {
+    // setBlogs(allBlogs.data);
+
+    async function fetchBlog() {
+      const allBlogs = await getBlogs();
+      setBlogs(allBlogs.data);
+      // console.log(allBlogs);
+    }
+    fetchBlog();
+  }, []);
   const data = [
     {
       title: "Is it worth investing in real estate?",
@@ -95,9 +107,7 @@ const Home = () => {
   return (
     <div>
       <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
-        {data.map((val, index) => (
-          <BlogCard blogData={val} />
-        ))}
+        {blogs && blogs.map((val, index) => <BlogCard blogData={val} />)}
       </div>
     </div>
   );
