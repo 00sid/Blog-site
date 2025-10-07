@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Blog from "./pages/Blog";
 import CreateBlog from "./pages/CreateBlog";
 import NoPage from "./pages/NoPage";
+import FilteredCategory from "./pages/FilteredCategory";
 
 function App() {
   return (
@@ -13,7 +14,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Layout />}>
             <Route path="/" element={<Home />}></Route>
-            <Route path="/blog" element={<Blog />}></Route>
+            <Route path="/:category" element={<FilteredCategory />}></Route>
+            <Route path="/blog/:id" element={<Blog />}></Route>
             <Route path="/create" element={<CreateBlog />}></Route>
             <Route path="*" element={<NoPage />}></Route>
           </Route>
