@@ -3,10 +3,10 @@ import { Outlet, Link, Links } from "react-router-dom";
 
 const Layout = () => {
   const menus = [
-    { text: "Nature", path: "/" },
-    { text: "Travel", path: "/" },
-    { text: "Technology", path: "/" },
-    { text: "Politics", path: "/" },
+    { text: "Nature", path: "/Nature" },
+    { text: "Travel", path: "/Travel" },
+    { text: "Technology", path: "/Technology" },
+    { text: "Politics", path: "/Politics" },
   ];
   return (
     <div>
@@ -21,7 +21,7 @@ const Layout = () => {
             <ul className="flex gap-5  items-center">
               {menus.map((menu, index) => (
                 <li key={index}>
-                  <Link>
+                  <Link to={menu.path}>
                     <span>{menu.text}</span>
                   </Link>
                 </li>
